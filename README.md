@@ -1,1 +1,0 @@
-# spidy_portfolio
